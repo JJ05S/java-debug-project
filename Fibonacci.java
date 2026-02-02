@@ -25,7 +25,7 @@ public class Fibonacci {
             b = temp;
         }
         // Deliberate bug: returns 'a' instead of 'b' for n >= 2
-        return a;
+        return b; // Final fix
     }
 }
 // ...existing code...
